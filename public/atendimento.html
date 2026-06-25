@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atendimento | FastFood Express</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="atendimento">
+    <main class="chat-page">
+      <section class="chat-shell">
+        <header class="chat-header">
+          <div>
+            <span class="badge">Área protegida</span>
+            <h1>Atendimento do FastFood Express</h1>
+            <p id="usuario-logado" class="small-text"></p>
+          </div>
+          <button id="logout-btn" class="btn btn-secondary" type="button">
+            Sair
+          </button>
+        </header>
+
+        <section class="examples-box">
+          <h2>Perguntas rápidas</h2>
+          <div class="tag-list">
+            <button class="tag-button" type="button" data-example="Como acompanho meu pedido?">
+              Pedido
+            </button>
+            <button class="tag-button" type="button" data-example="Quais formas de pagamento voces aceitam?">
+              Pagamento
+            </button>
+            <button class="tag-button" type="button" data-example="Meu pedido esta atrasado.">
+              Atraso
+            </button>
+            <button class="tag-button" type="button" data-example="Quero cancelar meu pedido.">
+              Cancelamento
+            </button>
+            <button class="tag-button" type="button" data-example="Qual e o cardapio de hoje?">
+              Cardapio
+            </button>
+            <button class="tag-button" type="button" data-example="Qual e o horario de funcionamento?">
+              Horário
+            </button>
+          </div>
+        </section>
+
+        <section id="mensagens-lista" class="messages-list"></section>
+
+        <p id="chat-status" class="status-message"></p>
+
+        <form id="chat-form" class="chat-form">
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            rows="3"
+            placeholder="Digite sua duvida sobre pedido, pagamento, atraso, cancelamento, cardapio ou horario"
+          ></textarea>
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/utils.js"></script>
+    <script src="/atendimento.js"></script>
+  </body>
+</html>

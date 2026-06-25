@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | FastFood Express</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="login">
+    <main class="form-page">
+      <section class="form-card">
+        <a class="back-link" href="/">Voltar para a pagina inicial</a>
+        <h1>Entrar no sistema</h1>
+        <p>
+          Faça login para acessar o atendimento do chatbot do FastFood Express.
+        </p>
+
+        <form id="login-form" class="form">
+          <label for="login-email">E-mail</label>
+          <input id="login-email" name="email" type="email" placeholder="Digite seu e-mail" />
+
+          <label for="login-senha">Senha</label>
+          <input id="login-senha" name="senha" type="password" placeholder="Digite sua senha" />
+
+          <button type="submit" class="btn btn-primary full-width">Entrar</button>
+        </form>
+
+        <p id="login-status" class="status-message"></p>
+
+        <p class="small-text">
+          Ainda não tem conta?
+          <a href="/cadastro">Cadastre-se aqui</a>.
+        </p>
+      </section>
+    </main>
+
+    <script src="/utils.js"></script>
+    <script src="/login.js"></script>
+  </body>
+</html>

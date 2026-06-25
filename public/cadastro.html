@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro | FastFood Express</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body data-page="cadastro">
+    <main class="form-page">
+      <section class="form-card">
+        <a class="back-link" href="/">Voltar para a página inicial</a>
+        <h1>Criar conta</h1>
+        <p>
+          Cadastre um novo cliente para usar o chatbot do FastFood Express.s
+        </p>
+
+        <form id="cadastro-form" class="form">
+          <label for="cadastro-nome">Nome</label>
+          <input id="cadastro-nome" name="nome" type="text" placeholder="Digite seu nome" />
+
+          <label for="cadastro-email">E-mail</label>
+          <input id="cadastro-email" name="email" type="email" placeholder="Digite seu e-mail" />
+
+          <label for="cadastro-senha">Senha</label>
+          <input id="cadastro-senha" name="senha" type="password" placeholder="Crie uma senha" />
+
+          <button type="submit" class="btn btn-primary full-width">Cadastrar</button>
+        </form>
+
+        <p id="cadastro-status" class="status-message"></p>
+
+        <p class="small-text">
+          Já possui conta?
+          <a href="/login">Fazer login</a>.
+        </p>
+      </section>
+    </main>
+
+    <script src="/utils.js"></script>
+    <script src="/cadastro.js"></script>
+  </body>
+</html>
